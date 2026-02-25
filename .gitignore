@@ -1,0 +1,25 @@
+# Fichiers binaires ou objets compilés
+obj/
+*.o
+*.obj
+*.exe
+*.out
+
+# Fichiers temporaires ou de sauvegarde
+*~
+*.swp
+*.bak
+
+# Dossiers spécifiques à l’environnement de développement
+.vscode/
+.idea/
+.DS_Store
+
+# Fichiers ou dossiers spécifiques au projet
+brouillon/
+Crow/
+# Fichiers de logs ou caches
+*.log
+
+# Si tu compiles dans un dossier build
+build/
